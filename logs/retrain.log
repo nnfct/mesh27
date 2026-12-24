@@ -1,0 +1,9 @@
+cover latent 2 101 accuracy 0.30226 by hop [0, 10650, 2182, 1429, 1209] [0, 10650, 16641, 11115, 9659] seconds 15.25
+cover_latent_2_101 training traces equal True max abs parameter error 0.0 acc 0.3022648737980769
+check packet 2 101 accuracy 0.38587 by hop [0, 15911, 0, 3794, 0] [0, 15911, 0, 30353, 0] seconds 15.29
+check_packet_2_101 training traces equal True max abs parameter error 0.0 acc 0.38587364783653844
+check latent 2 101 accuracy 0.38681 by hop [0, 15911, 0, 3819, 0] [0, 15911, 0, 30353, 0] seconds 15.85
+check_latent_2_101 training traces equal True max abs parameter error 0.0 acc 0.38681265024038464
+cover packet 2 101 accuracy 0.57463 by hop [0, 10650, 16641, 1436, 1245] [0, 10650, 16641, 11115, 9659] seconds 13.49
+cover_packet_2_101 training traces equal True max abs parameter error 0.0 acc 0.5746319110576923
+PASS. Exact weights, loss traces and hit counts in all four independent retrainings on this runtime.

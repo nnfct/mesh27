@@ -1,0 +1,11 @@
+cover latent 2 7 100 2.0626 0.16827 1.65
+cover latent 2 7 200 1.74822 0.30769 3.38
+cover latent 2 7 300 1.71233 0.28606 5.14
+cover latent 2 7 400 1.63022 0.33413 6.87
+cover latent 2 7 500 1.64477 0.3101 8.48
+cover latent 2 7 600 1.65614 0.30048 10.11
+cover latent 2 7 700 1.63419 0.28365 11.69
+cover latent 2 7 800 1.64342 0.32692 13.13
+cover latent 2 7 900 1.73817 0.28125 14.81
+cover latent 2 7 1000 1.7399 0.29327 16.48
+cover latent 2 7 accuracy 0.29714 by hop [0, 5266, 1039, 709, 588] [0, 5266, 8259, 5595, 4826] seconds 16.48

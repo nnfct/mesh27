@@ -1,0 +1,62 @@
+cover cached 2 101 accuracy 0.54605 by hop [0, 10650, 15128, 1423, 1238] [0, 10650, 16641, 11115, 9659] seconds 16.14
+1 cover_cached_2_101
+cover stream 2 101 accuracy 0.54648 by hop [0, 10650, 15127, 1427, 1254] [0, 10650, 16641, 11115, 9659] seconds 16.49
+2 cover_stream_2_101
+cover greedy 2 101 accuracy 0.48216 by hop [0, 10650, 11809, 1398, 1194] [0, 10650, 16641, 11115, 9659] seconds 15.62
+3 cover_greedy_2_101
+capopt cached 2 101 accuracy 0.54828 by hop [0, 10082, 15865, 1474, 1176] [0, 10082, 16587, 12241, 9578] seconds 15.49
+4 capopt_cached_2_101
+tier cached 2 101 accuracy 0.36422 by hop [0, 3725, 10983, 2138, 1651] [0, 3725, 12221, 17112, 13060] seconds 16.3
+5 tier_cached_2_101
+cover cached 2 102 accuracy 0.54449 by hop [0, 10514, 15213, 1411, 1161] [0, 10514, 16773, 11104, 9584] seconds 15.78
+6 cover_cached_2_102
+cover stream 2 102 accuracy 0.54436 by hop [0, 10514, 15198, 1433, 1132] [0, 10514, 16773, 11104, 9584] seconds 15.26
+7 cover_stream_2_102
+cover greedy 2 102 accuracy 0.48199 by hop [0, 10514, 11925, 1392, 1147] [0, 10514, 16773, 11104, 9584] seconds 15.93
+8 cover_greedy_2_102
+capopt cached 2 102 accuracy 0.54909 by hop [0, 9952, 15970, 1545, 1200] [0, 9952, 16727, 12382, 9621] seconds 18.37
+9 capopt_cached_2_102
+tier cached 2 102 accuracy 0.3686 by hop [0, 3907, 11061, 2101, 1663] [0, 3907, 12276, 17027, 13045] seconds 21.31
+10 tier_cached_2_102
+cover cached 2 103 accuracy 0.54513 by hop [0, 10513, 15162, 1408, 1257] [0, 10513, 16666, 11134, 9733] seconds 19.03
+11 cover_cached_2_103
+cover stream 2 103 accuracy 0.54449 by hop [0, 10513, 15138, 1479, 1215] [0, 10513, 16666, 11134, 9733] seconds 19.66
+12 cover_stream_2_103
+cover greedy 2 103 accuracy 0.48101 by hop [0, 10513, 11782, 1447, 1228] [0, 10513, 16666, 11134, 9733] seconds 16.03
+13 cover_greedy_2_103
+capopt cached 2 103 accuracy 0.5484 by hop [0, 9898, 15917, 1577, 1230] [0, 9898, 16665, 12303, 9719] seconds 16.3
+14 capopt_cached_2_103
+tier cached 2 103 accuracy 0.36918 by hop [0, 3802, 11017, 2187, 1761] [0, 3802, 12324, 16865, 13232] seconds 17.16
+15 tier_cached_2_103
+cover cached 2 104 accuracy 0.54395 by hop [0, 10425, 15277, 1354, 1224] [0, 10425, 16761, 10973, 9770] seconds 17.87
+16 cover_cached_2_104
+cover stream 2 104 accuracy 0.5443 by hop [0, 10425, 15296, 1373, 1213] [0, 10425, 16761, 10973, 9770] seconds 16.33
+17 cover_stream_2_104
+cover greedy 2 104 accuracy 0.4787 by hop [0, 10425, 11857, 1317, 1219] [0, 10425, 16761, 10973, 9770] seconds 14.69
+18 cover_greedy_2_104
+capopt cached 2 104 accuracy 0.54586 by hop [0, 9946, 15904, 1433, 1211] [0, 9946, 16671, 12253, 9709] seconds 15.46
+19 capopt_cached_2_104
+tier cached 2 104 accuracy 0.36629 by hop [0, 3905, 11000, 2084, 1643] [0, 3905, 12337, 16740, 13209] seconds 16.07
+20 tier_cached_2_104
+cover cached 2 105 accuracy 0.54098 by hop [0, 10439, 15179, 1421, 1130] [0, 10439, 16695, 11147, 9675] seconds 16.6
+21 cover_cached_2_105
+cover stream 2 105 accuracy 0.54122 by hop [0, 10439, 15180, 1431, 1148] [0, 10439, 16695, 11147, 9675] seconds 16.3
+22 cover_stream_2_105
+cover greedy 2 105 accuracy 0.47921 by hop [0, 10439, 11872, 1406, 1151] [0, 10439, 16695, 11147, 9675] seconds 16.8
+23 cover_greedy_2_105
+capopt cached 2 105 accuracy 0.54858 by hop [0, 9959, 15858, 1580, 1249] [0, 9959, 16588, 12289, 9667] seconds 19.51
+24 capopt_cached_2_105
+tier cached 2 105 accuracy 0.36306 by hop [0, 3710, 11009, 2122, 1644] [0, 3710, 12298, 16943, 13218] seconds 16.93
+25 tier_cached_2_105
+cover latent 2 101 accuracy 0.30677 by hop [0, 10650, 2502, 1349, 1193] [0, 10650, 16641, 11115, 9659] seconds 84.53
+26 cover_latent_2_101
+cover latent 2 101 accuracy 0.32005 by hop [0, 10650, 3151, 1406, 1216] [0, 10650, 16641, 11115, 9659] seconds 33.15
+27 cover_latent_2_101
+cover latent 2 102 accuracy 0.31443 by hop [0, 10514, 2997, 1379, 1164] [0, 10514, 16773, 11104, 9584] seconds 78.68
+28 cover_latent_2_102
+cover latent 2 102 accuracy 0.30287 by hop [0, 10514, 2399, 1389, 1183] [0, 10514, 16773, 11104, 9584] seconds 29.13
+29 cover_latent_2_102
+cover latent 2 103 accuracy 0.30927 by hop [0, 10513, 2703, 1352, 1265] [0, 10513, 16666, 11134, 9733] seconds 67.44
+30 cover_latent_2_103
+cover latent 2 103 accuracy 0.30854 by hop [0, 10513, 2716, 1374, 1148] [0, 10513, 16666, 11134, 9733] seconds 34.25
+31 cover_latent_2_103

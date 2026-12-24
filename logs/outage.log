@@ -1,0 +1,20 @@
+C tested
+D tested
+E tested
+P tested
+{'q': 0.15, 'pattern': 'C', 'empirical': 38.40031550480769, 'adjusted': 38.46153846153846}
+{'q': 0.15, 'pattern': 'D', 'empirical': 36.45377961881868, 'adjusted': 36.51442307692308}
+{'q': 0.15, 'pattern': 'E', 'empirical': 35.743550394917584, 'adjusted': 35.79326923076923}
+{'q': 0.15, 'pattern': 'P', 'empirical': 33.8474845467033, 'adjusted': 33.918269230769226}
+{'q': 0.285, 'pattern': 'C', 'empirical': 38.39988088083791, 'adjusted': 38.46153846153847}
+{'q': 0.285, 'pattern': 'D', 'empirical': 38.5991704584478, 'adjusted': 38.65625}
+{'q': 0.285, 'pattern': 'E', 'empirical': 38.53641504979396, 'adjusted': 38.58413461538461}
+{'q': 0.285, 'pattern': 'P', 'empirical': 37.559405048076925, 'adjusted': 37.61778846153846}
+{'q': 0.36, 'pattern': 'C', 'empirical': 38.39963942307692, 'adjusted': 38.46153846153846}
+{'q': 0.36, 'pattern': 'D', 'empirical': 39.79105425824176, 'adjusted': 39.84615384615385}
+{'q': 0.36, 'pattern': 'E', 'empirical': 40.08800652472527, 'adjusted': 40.13461538461539}
+{'q': 0.36, 'pattern': 'P', 'empirical': 39.621583104395604, 'adjusted': 39.67307692307692}
+{'q': 0.7, 'pattern': 'C', 'empirical': 38.39854481456044, 'adjusted': 38.46153846153846}
+{'q': 0.7, 'pattern': 'D', 'empirical': 45.19426081730769, 'adjusted': 45.24038461538461}
+{'q': 0.7, 'pattern': 'E', 'empirical': 47.121887877747255, 'adjusted': 47.16346153846153}
+{'q': 0.7, 'pattern': 'P', 'empirical': 48.97012362637362, 'adjusted': 48.99038461538461}

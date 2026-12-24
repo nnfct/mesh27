@@ -1,0 +1,24 @@
+cover latent 2 101 accuracy 0.29205 by hop [0, 9741, 2550, 1413, 1153] [0, 10650, 16641, 11115, 9659] seconds 19.42
+check latent 2 101 accuracy 0.37755 by hop [0, 15273, 0, 3873, 0] [0, 15911, 0, 30353, 0] seconds 19.71
+check_latent_2_101
+check packet 2 101 accuracy 0.38672 by hop [0, 15791, 0, 3930, 0] [0, 15911, 0, 30353, 0] seconds 20.32
+check_packet_2_101
+cover_latent_2_101
+check latent 2 102 accuracy 0.37355 by hop [0, 15098, 0, 3901, 0] [0, 15727, 0, 30545, 0] seconds 18.9
+cover packet 2 101 accuracy 0.57313 by hop [0, 10650, 16641, 1362, 1198] [0, 10650, 16641, 11115, 9659] seconds 19.59
+cover_packet_2_101
+check_latent_2_102
+check packet 2 102 accuracy 0.38001 by hop [0, 15450, 0, 3924, 0] [0, 15727, 0, 30545, 0] seconds 18.92
+check_packet_2_102
+cover latent 2 102 accuracy 0.2642 by hop [0, 8244, 2497, 1449, 1221] [0, 10514, 16773, 11104, 9584] seconds 19.44
+cover_latent_2_102
+cover packet 2 102 accuracy 0.56742 by hop [0, 10490, 16487, 1376, 1231] [0, 10514, 16773, 11104, 9584] seconds 19.69
+cover_packet_2_102
+check latent 2 103 accuracy 0.36559 by hop [0, 14752, 0, 3847, 0] [0, 15721, 0, 30530, 0] seconds 19.29
+check_latent_2_103
+cover latent 2 103 accuracy 0.27212 by hop [0, 8639, 2573, 1411, 1193] [0, 10513, 16666, 11134, 9733] seconds 19.51
+check packet 2 103 accuracy 0.38238 by hop [0, 15663, 0, 3827, 0] [0, 15721, 0, 30530, 0] seconds 19.89
+check_packet_2_103
+cover_latent_2_103
+cover packet 2 103 accuracy 0.57056 by hop [0, 10513, 16660, 1376, 1152] [0, 10513, 16666, 11134, 9733] seconds 19.79
+cover_packet_2_103

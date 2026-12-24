@@ -1,0 +1,11 @@
+cover packet 2 7 100 2.01867 0.22356 1.65
+cover packet 2 7 200 0.9625 0.64423 3.39
+cover packet 2 7 300 1.05206 0.56971 5.06
+cover packet 2 7 400 0.97212 0.6274 6.66
+cover packet 2 7 500 1.01873 0.57212 8.37
+cover packet 2 7 600 1.05329 0.5601 10.0
+cover packet 2 7 700 1.043 0.55769 11.65
+cover packet 2 7 800 0.99186 0.59615 13.28
+cover packet 2 7 900 1.13414 0.53125 14.77
+cover packet 2 7 1000 1.09871 0.52404 16.45
+cover packet 2 7 accuracy 0.56795 by hop [0, 5266, 8259, 706, 571] [0, 5266, 8259, 5595, 4826] seconds 16.45

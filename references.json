@@ -1,0 +1,127 @@
+[
+  {
+    "id": "2006.05205",
+    "title": "On the Bottleneck of Graph Neural Networks and its Practical Implications",
+    "authors": [
+      "Alon, Uri",
+      "Yahav, Eran"
+    ],
+    "url": "https://arxiv.org/abs/2006.05205"
+  },
+  {
+    "id": "2312.04927",
+    "title": "Zoology: Measuring and Improving Recall in Efficient Language Models",
+    "authors": [
+      "Arora, Simran",
+      "Eyuboglu, Sabri",
+      "Timalsina, Aman",
+      "Johnson, Isys",
+      "Poli, Michael",
+      "Zou, James",
+      "Rudra, Atri",
+      "R\u00e9, Christopher"
+    ],
+    "url": "https://arxiv.org/abs/2312.04927"
+  },
+  {
+    "id": "2210.08031",
+    "title": "Neural Attentive Circuits",
+    "authors": [
+      "Rahaman, Nasim",
+      "Weiss, Martin",
+      "Locatello, Francesco",
+      "Pal, Chris",
+      "Bengio, Yoshua",
+      "Sch\u00f6lkopf, Bernhard",
+      "Li, Li Erran",
+      "Ballas, Nicolas"
+    ],
+    "url": "https://arxiv.org/abs/2210.08031"
+  },
+  {
+    "id": "2207.06881",
+    "title": "Recurrent Memory Transformer",
+    "authors": [
+      "Bulatov, Aydar",
+      "Kuratov, Yuri",
+      "Burtsev, Mikhail S."
+    ],
+    "url": "https://arxiv.org/abs/2207.06881"
+  },
+  {
+    "id": "2301.13196",
+    "title": "Looped Transformers as Programmable Computers",
+    "authors": [
+      "Giannou, Angeliki",
+      "Rajput, Shashank",
+      "Sohn, Jy-yong",
+      "Lee, Kangwook",
+      "Lee, Jason D.",
+      "Papailiopoulos, Dimitris"
+    ],
+    "url": "https://arxiv.org/abs/2301.13196"
+  },
+  {
+    "id": "2612.23876",
+    "title": "Graph-Looped Transformer",
+    "authors": [
+      "Chen, Michael K.",
+      "Dahal, Samip",
+      "Vegesna, Akshay"
+    ],
+    "url": "https://arxiv.org/abs/2612.23876"
+  },
+  {
+    "id": "2303.06147",
+    "title": "Exphormer: Sparse Transformers for Graphs",
+    "authors": [
+      "Shirzad, Hamed",
+      "Velingker, Ameya",
+      "Venkatachalam, Balaji",
+      "Sutherland, Danica J.",
+      "Sinop, Ali Kemal"
+    ],
+    "url": "https://arxiv.org/abs/2303.06147"
+  },
+  {
+    "id": "1706.03762",
+    "title": "Attention Is All You Need",
+    "authors": [
+      "Vaswani, Ashish",
+      "Shazeer, Noam",
+      "Parmar, Niki",
+      "Uszkoreit, Jakob",
+      "Jones, Llion",
+      "Gomez, Aidan N.",
+      "Kaiser, Lukasz",
+      "Polosukhin, Illia"
+    ],
+    "url": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "id": "2502.05171",
+    "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+    "authors": [
+      "Geiping, Jonas",
+      "McLeish, Sean",
+      "Jain, Neel",
+      "Kirchenbauer, John",
+      "Singh, Siddharth",
+      "Bartoldson, Brian R.",
+      "Kailkhura, Bhavya",
+      "Bhatele, Abhinav",
+      "Goldstein, Tom"
+    ],
+    "url": "https://arxiv.org/abs/2502.05171"
+  },
+  {
+    "id": "1410.5401",
+    "title": "Neural Turing Machines",
+    "authors": [
+      "Graves, Alex",
+      "Wayne, Greg",
+      "Danihelka, Ivo"
+    ],
+    "url": "https://arxiv.org/abs/1410.5401"
+  }
+]

@@ -1,0 +1,11 @@
+check latent 2 7 100 2.03415 0.21154 1.68
+check latent 2 7 200 1.45442 0.40144 3.39
+check latent 2 7 300 1.49203 0.37981 5.05
+check latent 2 7 400 1.37766 0.4351 6.85
+check latent 2 7 500 1.44712 0.38462 8.48
+check latent 2 7 600 1.49576 0.35577 10.13
+check latent 2 7 700 1.49925 0.35337 11.8
+check latent 2 7 800 1.46303 0.375 13.42
+check latent 2 7 900 1.54395 0.36538 15.05
+check latent 2 7 1000 1.54036 0.33654 16.7
+check latent 2 7 accuracy 0.38191 by hop [0, 7868, 0, 1872, 0] [0, 7868, 0, 15254, 0] seconds 16.7

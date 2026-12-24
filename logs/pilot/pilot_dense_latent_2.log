@@ -1,0 +1,11 @@
+dense latent 2 7 100 0.87984 0.75962 1.63
+dense latent 2 7 200 0.00755 1.0 3.35
+dense latent 2 7 300 0.00331 1.0 5.14
+dense latent 2 7 400 0.00218 1.0 6.77
+dense latent 2 7 500 0.00155 1.0 8.43
+dense latent 2 7 600 0.00122 1.0 9.96
+dense latent 2 7 700 0.00104 1.0 11.59
+dense latent 2 7 800 0.00093 1.0 13.04
+dense latent 2 7 900 0.00088 1.0 14.58
+dense latent 2 7 1000 0.00082 1.0 16.21
+dense latent 2 7 accuracy 1.0 by hop [0, 26624, 0, 0, 0] [0, 26624, 0, 0, 0] seconds 16.21

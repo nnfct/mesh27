@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 422" role="img" aria-labelledby="title desc">
+<title id="title">The same placement change has opposite effects under two relay rules</title>
+<desc id="desc">Left, three slices of each grid. The checkerboard C connects 54 reader-bank pairs directly, none at distance two. Placement P connects 36 directly and 57 at distance two. Right, changing from C to P lowers accuracy by 8.25 percentage points for recurrent attention and increases it by 18.89 for full packets.</desc>
+<rect width="1040" height="422" fill="#f7f7f0" rx="16"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#112f3c">
+<path d="M545 32V391" stroke="#c4d3d0"/>
+<text x="30" y="43" font-size="24" text-anchor="start" font-weight="700" fill="#112f3c">27 sites in three slices</text>
+<text x="575" y="43" font-size="24" text-anchor="start" font-weight="700" fill="#112f3c">Change in retrieval accuracy</text>
+<rect x="32" y="68" width="20" height="20" rx="3" fill="#126293"/>
+<text x="61" y="84" font-size="16" text-anchor="start" font-weight="400" fill="#112f3c">13 readers</text>
+<circle cx="197" cy="78" r="10" fill="#bf521a"/>
+<text x="217" y="84" font-size="16" text-anchor="start" font-weight="400" fill="#112f3c">14 banks</text>
+<text x="575" y="84" font-size="17" text-anchor="start" font-weight="400" fill="#112f3c">P minus C, percentage points</text>
+<text x="30" y="156" font-size="24" text-anchor="start" font-weight="700" fill="#112f3c">C</text>
+<circle cx="82" cy="118" r="10" fill="#bf521a"/>
+<rect x="101" y="108" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="140" cy="118" r="10" fill="#bf521a"/>
+<rect x="72" y="137" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="111" cy="147" r="10" fill="#bf521a"/>
+<rect x="130" y="137" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="82" cy="176" r="10" fill="#bf521a"/>
+<rect x="101" y="166" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="140" cy="176" r="10" fill="#bf521a"/>
+<rect x="178" y="108" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="217" cy="118" r="10" fill="#bf521a"/>
+<rect x="236" y="108" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="188" cy="147" r="10" fill="#bf521a"/>
+<rect x="207" y="137" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="246" cy="147" r="10" fill="#bf521a"/>
+<rect x="178" y="166" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="217" cy="176" r="10" fill="#bf521a"/>
+<rect x="236" y="166" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="294" cy="118" r="10" fill="#bf521a"/>
+<rect x="313" y="108" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="352" cy="118" r="10" fill="#bf521a"/>
+<rect x="284" y="137" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="323" cy="147" r="10" fill="#bf521a"/>
+<rect x="342" y="137" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="294" cy="176" r="10" fill="#bf521a"/>
+<rect x="313" y="166" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="352" cy="176" r="10" fill="#bf521a"/>
+<text x="383" y="142" font-size="18" text-anchor="start" font-weight="700" fill="#112f3c">54 direct</text>
+<text x="383" y="169" font-size="17" text-anchor="start" font-weight="400" fill="#112f3c">+ 0 at hop 2</text>
+<text x="30" y="295" font-size="24" text-anchor="start" font-weight="700" fill="#112f3c">P</text>
+<circle cx="82" cy="257" r="10" fill="#bf521a"/>
+<circle cx="111" cy="257" r="10" fill="#bf521a"/>
+<rect x="130" y="247" width="20" height="20" rx="3" fill="#126293"/>
+<rect x="72" y="276" width="20" height="20" rx="3" fill="#126293"/>
+<rect x="101" y="276" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="140" cy="286" r="10" fill="#bf521a"/>
+<circle cx="82" cy="315" r="10" fill="#bf521a"/>
+<rect x="101" y="305" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="140" cy="315" r="10" fill="#bf521a"/>
+<rect x="178" y="247" width="20" height="20" rx="3" fill="#126293"/>
+<rect x="207" y="247" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="246" cy="257" r="10" fill="#bf521a"/>
+<circle cx="188" cy="286" r="10" fill="#bf521a"/>
+<circle cx="217" cy="286" r="10" fill="#bf521a"/>
+<rect x="236" y="276" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="188" cy="315" r="10" fill="#bf521a"/>
+<rect x="207" y="305" width="20" height="20" rx="3" fill="#126293"/>
+<rect x="236" y="305" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="294" cy="257" r="10" fill="#bf521a"/>
+<rect x="313" y="247" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="352" cy="257" r="10" fill="#bf521a"/>
+<rect x="284" y="276" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="323" cy="286" r="10" fill="#bf521a"/>
+<rect x="342" y="276" width="20" height="20" rx="3" fill="#126293"/>
+<rect x="284" y="305" width="20" height="20" rx="3" fill="#126293"/>
+<circle cx="323" cy="315" r="10" fill="#bf521a"/>
+<circle cx="352" cy="315" r="10" fill="#bf521a"/>
+<text x="383" y="281" font-size="18" text-anchor="start" font-weight="700" fill="#112f3c">36 direct</text>
+<text x="383" y="308" font-size="17" text-anchor="start" font-weight="400" fill="#112f3c">+ 57 at hop 2</text>
+<text x="30" y="386" font-size="16" text-anchor="start" font-weight="600" fill="#112f3c">Pairs within two hops      C   54 / 182       P   93 / 182</text>
+<path d="M727 145V322" stroke="#53676b" stroke-width="1.4"/>
+<text x="575" y="131" font-size="19" text-anchor="start" font-weight="600" fill="#112f3c">Recurrent attention</text>
+<rect x="644.5" y="150" width="82.5" height="34" rx="3" fill="#913819"/>
+<text x="635.5" y="174" font-size="17" text-anchor="end" font-weight="700" fill="#913819">−8.25</text>
+<text x="575" y="258" font-size="19" text-anchor="start" font-weight="600" fill="#112f3c">Full packets</text>
+<rect x="728" y="277" width="188.9" height="34" rx="3" fill="#086c61"/>
+<text x="925.9" y="301" font-size="17" text-anchor="start" font-weight="700" fill="#086c61">+18.89</text>
+<text x="727" y="341" font-size="14" text-anchor="middle" font-weight="500" fill="#495f67">0</text>
+<text x="575" y="386" font-size="16" text-anchor="start" font-weight="400" fill="#112f3c">Two rounds   /   10 paired seeds   /   Synthetic task</text>
+</g></svg>

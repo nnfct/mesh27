@@ -1,0 +1,10 @@
+Checked geometry, histogram totals, tied optima and independent port matchings.
+Replayed 20
+Replayed 40
+Replayed 60
+Replayed 80
+Replayed 100
+Replayed 120
+Replayed 140
+Replayed 160
+PASS. 178 checkpoints. 9,478,144 predictions scored. All per-hop hit counts and denominators reproduced. Locality checks passed.

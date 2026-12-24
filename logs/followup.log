@@ -1,0 +1,50 @@
+check stream 2 101 accuracy 0.38555 by hop [0, 15911, 0, 3784, 0] [0, 15911, 0, 30353, 0] seconds 16.53
+check_stream_2_101
+cover broadcast 2 101 accuracy 0.52177 by hop [0, 10650, 13855, 1418, 1230] [0, 10650, 16641, 11115, 9659] seconds 16.44
+cover_broadcast_2_101
+check stream 2 102 accuracy 0.38396 by hop [0, 15727, 0, 3824, 0] [0, 15727, 0, 30545, 0] seconds 16.78
+check_stream_2_102
+cover broadcast 2 102 accuracy 0.52075 by hop [0, 10514, 13967, 1423, 1148] [0, 10514, 16773, 11104, 9584] seconds 15.04
+cover_broadcast_2_102
+cover broadcast 2 103 accuracy 0.51957 by hop [0, 10513, 13853, 1428, 1213] [0, 10513, 16666, 11134, 9733] seconds 15.5
+check stream 2 103 accuracy 0.38383 by hop [0, 15721, 0, 3852, 0] [0, 15721, 0, 30530, 0] seconds 16.65
+check_stream_2_103
+cover_broadcast_2_103
+check stream 2 104 accuracy 0.38116 by hop [0, 15733, 0, 3708, 0] [0, 15733, 0, 30553, 0] seconds 14.37
+check_stream_2_104
+cover broadcast 2 104 accuracy 0.51932 by hop [0, 10425, 13967, 1360, 1211] [0, 10425, 16761, 10973, 9770] seconds 16.09
+cover_broadcast_2_104
+check stream 2 105 accuracy 0.38142 by hop [0, 15637, 0, 3840, 0] [0, 15637, 0, 30497, 0] seconds 15.35
+check_stream_2_105
+cover broadcast 2 105 accuracy 0.51517 by hop [0, 10439, 13795, 1380, 1170] [0, 10439, 16695, 11147, 9675] seconds 15.8
+cover_broadcast_2_105
+cover stream 2 106 accuracy 0.54393 by hop [0, 10524, 15099, 1420, 1279] [0, 10524, 16599, 11044, 9865] seconds 15.39
+check stream 2 106 accuracy 0.38524 by hop [0, 15850, 0, 3764, 0] [0, 15850, 0, 30403, 0] seconds 15.67
+check_stream_2_106
+cover_stream_2_106
+cover broadcast 2 106 accuracy 0.52073 by hop [0, 10524, 13817, 1436, 1292] [0, 10524, 16599, 11044, 9865] seconds 15.45
+cover_broadcast_2_106
+cover stream 2 107 accuracy 0.54567 by hop [0, 10507, 15316, 1401, 1196] [0, 10507, 16847, 10997, 9621] seconds 14.84
+check stream 2 107 accuracy 0.38685 by hop [0, 15806, 0, 3896, 0] [0, 15806, 0, 30418, 0] seconds 15.52
+check_stream_2_107
+cover_stream_2_107
+cover broadcast 2 107 accuracy 0.52073 by hop [0, 10507, 13975, 1358, 1244] [0, 10507, 16847, 10997, 9621] seconds 17.12
+cover_broadcast_2_107
+check stream 2 108 accuracy 0.3824 by hop [0, 15642, 0, 3847, 0] [0, 15642, 0, 30626, 0] seconds 16.96
+check_stream_2_108
+cover stream 2 108 accuracy 0.54592 by hop [0, 10602, 15092, 1447, 1237] [0, 10602, 16643, 11165, 9571] seconds 16.88
+cover_stream_2_108
+cover broadcast 2 108 accuracy 0.52203 by hop [0, 10602, 13805, 1447, 1243] [0, 10602, 16643, 11165, 9571] seconds 16.18
+cover_broadcast_2_108
+check stream 2 109 accuracy 0.38249 by hop [0, 15645, 0, 3795, 0] [0, 15645, 0, 30548, 0] seconds 16.68
+check_stream_2_109
+cover stream 2 109 accuracy 0.54393 by hop [0, 10260, 15384, 1452, 1165] [0, 10260, 16928, 11130, 9629] seconds 16.91
+cover_stream_2_109
+cover broadcast 2 109 accuracy 0.52034 by hop [0, 10260, 14161, 1425, 1169] [0, 10260, 16928, 11130, 9629] seconds 16.67
+cover_broadcast_2_109
+check stream 2 110 accuracy 0.39002 by hop [0, 16062, 0, 3843, 0] [0, 16062, 0, 30137, 0] seconds 16.91
+check_stream_2_110
+cover stream 2 110 accuracy 0.54697 by hop [0, 10693, 15256, 1357, 1168] [0, 10693, 16726, 11043, 9563] seconds 16.24
+cover_stream_2_110
+cover broadcast 2 110 accuracy 0.52338 by hop [0, 10693, 13917, 1363, 1210] [0, 10693, 16726, 11043, 9563] seconds 14.74
+cover_broadcast_2_110

@@ -1,0 +1,8 @@
+# Preserve the exact bytes recorded by SHA256SUMS on all operating systems.
+* -text
+*.pt binary
+*.svg linguist-generated=true
+Lab-KO.html linguist-generated=true
+logs/** linguist-generated=true
+results/** linguist-generated=true
+followup/metrics/** linguist-generated=true

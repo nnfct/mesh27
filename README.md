@@ -76,3 +76,11 @@ The first command retrains four primary seed-101 fits in temporary storage. The 
 Version 1.1.0 adds the explicit key-indexed control, both learned pooling controls, a standard-library checker and the teaching exercise. The original 178 fits are retained. OpenAI Codex assisted extensively with design, code, execution, analysis and writing after a human proposed the spatial compute and memory arrangement. This is independent research software and has not been peer reviewed.
 
 To report a reproduction issue, include the command, CPU, library versions, seed, expected result and observed result. Please omit private file paths and credentials.
+
+## Citation and reuse
+
+Geonwoo Byun (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.1.0) [Research software]. [Citation metadata](CITATION.cff).
+
+- The code is licensed under [Apache 2.0](LICENSE).
+- The documentation, figures, experimental results and trained weights are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). When sharing, credit the creator, link the license and indicate any changes.
+- In `Lab-KO.html`, the program is under Apache 2.0. The lesson and embedded model weights are under CC BY 4.0. See [NOTICE](NOTICE) for the scope of each license.

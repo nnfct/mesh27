@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Mesh27, please cite this release. See NOTICE for the separate licenses applying to the code and research materials."
+type: software
+title: "Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes"
+authors:
+  - family-names: Byun
+    given-names: Geonwoo
+version: "1.1.0"
+repository-code: "https://github.com/nnfct/mesh27"
+license-url: "https://github.com/nnfct/mesh27/blob/main/NOTICE"
+abstract: >-
+  A CPU benchmark for memory retrieval in a grid of Transformer modules.
+  It compares role assignments and message-passing rules using exhaustive
+  placement counts, trained checkpoints and reproducible evaluation streams.
+keywords:
+  - Transformers
+  - message passing
+  - associative recall
+  - memory retrieval
+  - reproducibility

@@ -1,0 +1,20 @@
+{
+  "title": "Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Byun, Geonwoo"
+    }
+  ],
+  "description": "<p>Mesh27 v1.1.0 is a CPU-reproducible benchmark for studying how placement and message passing jointly affect memory retrieval. Thirteen readers query fourteen memory banks on an open 3 × 3 × 3 grid. Each bank holds a unique key, an initial symbol, a proposed update and a commit bit. The software generates all training and evaluation samples from seeds.</p>\n<p>Changing from the checkerboard to a selected two-hop optimum reduced retrieval accuracy by 8.25 percentage points with recurrent merged attention and increased it by 18.89 points with original packets. The signs held in all ten paired training seeds. Full packet forwarding can use additional transport and storage. A constructive one-vector solution and two learned pooling variants show that a single message vector alone does not explain the reversal. The experiments measure synthetic retrieval only. They do not measure HBM performance or language model quality.</p>\n<p>The release includes source code, counts covering 20,058,300 placements, 218 trained checkpoints, per-seed data and an offline interactive Korean lesson. Extract it and open Lab-KO.html in a browser for the lesson. Run python check.py in the extracted folder to check file hashes, the constructive example and the main paired contrasts using the Python standard library. See README.md for CPU replay and retraining instructions.</p>\n<p>The release contains components with two distinct licenses. The code is licensed under Apache 2.0 (Apache-2.0). The documentation, figures, experimental results and model weights, including the lesson text and embedded weights in Lab-KO.html, are licensed under CC BY 4.0 (CC-BY-4.0). The release includes separate license texts and a NOTICE explaining the scope of each.</p>\n<p>OpenAI Codex was used extensively for experiment design, implementation, execution, analysis, visualization and drafting, following a human proposal for the spatial arrangement of compute and memory. The software has not been peer reviewed.</p>",
+  "keywords": [
+    "Transformers",
+    "message passing",
+    "associative recall",
+    "memory retrieval",
+    "reproducibility",
+    "machine learning education"
+  ],
+  "access_right": "open",
+  "license": "other-open"
+}

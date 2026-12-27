@@ -10,6 +10,7 @@ import torch
 from geometry import DEG, OTHER, ROLES, SITES, STAGES, layout, orient, stream, REPS
 from geometry import neighbors
 from geometry import links, turn
+from baseline import evaluation_order
 import checkpoint
 import reader
 import routing
@@ -201,7 +202,7 @@ def byte_episodes(seed,k):
     """Archive-compatible input generator. Emit compact records at their source."""
     g = torch.Generator().manual_seed(stream('records',seed,k))
     n = max(map(len,OTHER.values()))*REPS
-    keys = torch.rand(26,n,32,generator=g).argsort(-1)[:,:,:26].byte()
+    keys = evaluation_order(torch.rand(26,n,32,generator=g),seed,k).byte()
     signs = torch.randint(2,(26,n,26),generator=g).byte()
     targets,partners = [],[]
     for site in SITES:

@@ -27,7 +27,7 @@ def signature():
 RECIPE = dict(steps=2, examples_per_step=832, learning_rate=16,
               initial=[0., 0., 0., 0., 0., 1.], optimizer="SGD",
               loss="mean binary cross entropy with logits",
-              train_signature="af257070150ed530fb671d6010fd629dde5fc46dedebf1926f68810ddd3d685c")
+              train_signature="04194482efab2f0c3b069edc89184b04533d2f390c4753b1724d25696d78a91e")
 
 
 def logits(weights, query, inbox):

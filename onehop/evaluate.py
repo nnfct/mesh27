@@ -62,7 +62,7 @@ def experiment(seed, sample, k, net, native, compiled, neural):
     cube, ref = graphs_for(sample, k)
     inputs = sha256(records.numpy().tobytes()+q.numpy().tobytes()).hexdigest()
     if seed == sample:
-        assert inputs == archive['data']
+        assert inputs == archive['data'], (seed, sample, k, inputs, archive['data'])
     row = dict(seed=seed, sample=sample, start=k, inputs=inputs)
     for mode in MODES:
         labels, table, choices = model.directory(sample,k,mode)
@@ -86,7 +86,7 @@ def experiment(seed, sample, k, net, native, compiled, neural):
         frozen = valid(compiled(q,records,ids))
         assert torch.equal(base,frozen), (seed, sample, k, mode, int((base!=frozen).sum()))
         if sample==seed and mode=='roles':
-            assert digest(base)==archive['pred']
+            assert digest(base)==archive['pred'], (seed, sample, k, digest(base), archive['pred'])
         shared = valid(neural(q.reshape(-1,8),local).view(code.shape))
         fused = valid(model.fused(native,seed,table)(q,records,code))
         packed = valid(model.packed(native,seed,table)(keys,values,code))

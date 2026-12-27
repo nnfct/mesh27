@@ -56,6 +56,10 @@ python3 -B benchmark.py > "$work/timings.json"
 
 [Evaluation](evaluate.py) verifies 12 tensor-only [checkpoints](weights/) against [parameter digests](references.json), regenerates the inputs and checks all 36 original role prediction digests. It then evaluates all three directories on both panels. It checks the native implementation against PyTorch, checks the exact-match control and records packed decisions. The old inputs use seeds 7101–7112 and the new ones use 8101–8112. Each seed supplies three layouts. The reader weights always come from 7101–7112. [The independent recount](audit.py) tracks positions by module ID and recomputes access, signed-pair consistency and all scores from saved decisions.
 
+**Cross-platform replay.** In v1.2.0 two keys can receive identical random priorities before selection. An unstable sort produced different inputs on macOS arm64 and Ubuntu x64. Across the 72 layouts, 8 of the 209,664 rows contain such a tie. The current [evaluation order](baseline.py) uses stable sorting and preserves the three reversed ties that affect the archived records, including a tie at the selection boundary. Both input formats use this rule before assigning values. The checks still require the original input digests, reference decisions and scores. Use the current main branch for cross-platform replay. The v1.2.0 tag retains the original generator and timings.
+
+The training signature covers all of `baseline.py`, including its evaluation code. Regenerating `training.json` on the original platform changed only that signature. The training algorithm, model weights, archived evaluation and reference digests are unchanged.
+
 To retrain one reference model, run `python3 -B baseline.py 7101 "$work/ref-7101"` after creating the temporary directory above. Choose another unused output path for each run. The included reference weights were trained on Linux x86-64. Retraining seed 7101 on macOS arm64 gave a different weight digest and identical decisions on its 16,128 fresh role requests. Preserve and investigate differences if a comparison fails on another platform.
 
 ## CPU costs

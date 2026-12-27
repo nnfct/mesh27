@@ -10,6 +10,12 @@
 
 [한국어 10분 실습](QUICKSTART-KO.md) · [Experiment plan](PROTOCOL.md) · [One-vector controls](followup/PLAN.md) · [Per-seed results](results/trials.csv)
 
+## Five-minute reproduction challenge
+
+**[Run four models in your browser →](https://nnfct.github.io/mesh27/)** · [Report a match or discrepancy](https://github.com/nnfct/mesh27/issues/new?template=reproduction.md) · [View reports](https://github.com/nnfct/mesh27/issues?q=is%3Aissue%20%22%5BReproduction%5D%22%20in%3Atitle)
+
+Compare 3,328 individual predictions with the PyTorch reference, then inspect the paired changes for ten seeds. The browser replays the first batch for seed 101 and separately recounts all 40 primary records. Nothing is posted automatically. To check the saved counts offline, run `python3 -B challenge/run.py` from the current main branch. The [guide](challenge/README.md) covers replay, fresh seeds and independent implementations. Please report negative results too.
+
 ## New in v1.2.0 · One turn, one exchange
 
 Can a small reader recover a bit if it sees the right record? The [one-hop experiment](onehop/README.md) uses a different task from the two-hop benchmark below. It has 26 active sites, a neutral center, unique five-bit keys and a binary answer. Each endpoint supplies one of six labels before any record travels.

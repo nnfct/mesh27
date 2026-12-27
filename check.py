@@ -88,6 +88,8 @@ def effects():
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Run Python without -O so assertions are active.')
     check_files();teach();effects()
+    if (D/'SHA256SUMS').is_file():
+        subprocess.run([sys.executable, '-B', str(D/'challenge/run.py')], check=True)
     # The legacy "fresh" command builds a two-hop-only experiment without a release manifest.
     if (D/'SHA256SUMS').is_file() or (D/'onehop').is_dir():
         for cmd in (('routing.py','--check'), ('reader.py',), ('audit.py',)):

@@ -5,6 +5,7 @@ title: "Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Me
 authors:
   - family-names: Byun
     given-names: Geonwoo
+    orcid: "https://orcid.org/0009-0002-5021-1538"
 version: "1.2.0"
 date-released: "2026-12-27"
 doi: "10.5281/zenodo.25678253"

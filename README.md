@@ -89,7 +89,7 @@ To report a reproduction issue, include the command, CPU, library versions, seed
 
 ## Citation and reuse
 
-Byun, Geonwoo (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.2.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25678253](https://doi.org/10.5281/zenodo.25678253)
+[Byun, Geonwoo](https://orcid.org/0009-0002-5021-1538) (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.2.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25678253](https://doi.org/10.5281/zenodo.25678253)
 
 This DOI identifies the software and its archived experiments. For the exact files behind these results, use the [v1.2.0 release](https://github.com/nnfct/mesh27/releases/tag/v1.2.0) or the [Zenodo archive](https://zenodo.org/records/25678253). [Citation metadata](CITATION.cff) lists the author, release date and source commit.
 

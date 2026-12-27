@@ -5,13 +5,14 @@ title: "Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Me
 authors:
   - family-names: Byun
     given-names: Geonwoo
-version: "1.1.0"
+version: "1.2.0"
 repository-code: "https://github.com/nnfct/mesh27"
 license-url: "https://github.com/nnfct/mesh27/blob/main/NOTICE"
 abstract: >-
   A CPU benchmark for memory retrieval in a grid of Transformer modules.
   It compares role assignments and message-passing rules using exhaustive
   placement counts, trained checkpoints and reproducible evaluation streams.
+  A one-hop task separates access to a record from reading its value.
 keywords:
   - Transformers
   - message passing

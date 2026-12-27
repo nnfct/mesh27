@@ -1,5 +1,7 @@
 """Fast standard-library verification. No model downloads, PyTorch, network or GPU."""
 from pathlib import Path
+import subprocess
+import sys
 import csv, json, math, statistics as st, hashlib, random
 from fractions import Fraction
 D=Path(__file__).resolve().parent
@@ -86,4 +88,8 @@ def effects():
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Run Python without -O so assertions are active.')
     check_files();teach();effects()
+    # The legacy "fresh" command builds a two-hop-only experiment without a release manifest.
+    if (D/'SHA256SUMS').is_file() or (D/'onehop').is_dir():
+        for cmd in (('routing.py','--check'), ('reader.py',), ('audit.py',)):
+            subprocess.run([sys.executable, '-B', *cmd], cwd=D/'onehop', check=True)
 

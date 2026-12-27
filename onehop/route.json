@@ -1,0 +1,94 @@
+{
+  "objective": "Maximize connected opposite-parity pairs under uniform demand.",
+  "constraint": "Fixed pre-turn slot hints. Preserve counts by corner, face and midpoint.",
+  "labels": "CAAMSAASCRCVSLVVMRRMMSVRMCR",
+  "pairs": 168,
+  "fixed_action_contacts": 48,
+  "original_at_identity_layout_contacts": 79,
+  "optimal_slot_contacts": 93,
+  "identified_endpoints_upper_bound": 120,
+  "perfect_reader_accuracy_pct": 77.67857143,
+  "action_index": "Even row, odd column. Hold first, then x y z, low then high, + then -.",
+  "row_and_column_order": "MSAVRC",
+  "actions": [
+    [
+      1,
+      2,
+      3,
+      0,
+      11,
+      4
+    ],
+    [
+      6,
+      9,
+      10,
+      2,
+      1,
+      8
+    ],
+    [
+      4,
+      3,
+      2,
+      0,
+      9,
+      1
+    ],
+    [
+      11,
+      8,
+      6,
+      1,
+      2,
+      12
+    ],
+    [
+      3,
+      4,
+      1,
+      11,
+      5,
+      2
+    ],
+    [
+      2,
+      1,
+      4,
+      9,
+      3,
+      3
+    ]
+  ],
+  "construction": {
+    "named_directories": 2263282560000,
+    "even_partitions": 56700,
+    "odd_partitions": 207900,
+    "even_orbits": 1340,
+    "orbit_size_counts": {
+      "6": 20,
+      "12": 43,
+      "24": 218,
+      "48": 1059
+    },
+    "even_partitions_by_best_score": {
+      "80": 96,
+      "81": 504,
+      "82": 1350,
+      "83": 2022,
+      "84": 5778,
+      "85": 7902,
+      "86": 9996,
+      "87": 10314,
+      "88": 11526,
+      "89": 4284,
+      "90": 1800,
+      "91": 684,
+      "92": 372,
+      "93": 72
+    },
+    "cell_counts_over_13_actions": 817414,
+    "pair_transitions_per_orbit": 9636,
+    "singleton_triple_choices_per_orbit": 1980
+  }
+}

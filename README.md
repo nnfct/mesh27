@@ -6,9 +6,17 @@
 
 [한국어 10분 실습](QUICKSTART-KO.md) · [Experiment plan](PROTOCOL.md) · [One-vector controls](followup/PLAN.md) · [Per-seed results](results/trials.csv)
 
+## New in v1.2.0 · One turn, one exchange
+
+Can a small reader recover a bit if it sees the right record? The [one-hop experiment](onehop/README.md) uses a different task from the two-hop benchmark below. It has 26 active sites, a neutral center, unique five-bit keys and a binary answer. Each endpoint supplies one of six labels before any record travels.
+
+On **193,536 fresh requests**, sharing six learned parameters across sites raised accuracy from **73.071% to 73.264%** with the original hints. Reporting labels for current positions and optimizing their assignment raised it to **77.679%**. This second change requires position information at both endpoints. Exact key matching without training attained the same score. Almost all of the gain came from making more targets visible.
+
+[Open the Korean cube exercise after downloading](onehop/demo.html) · [Search and proof](onehop/routing.py) · [CPU comparison and replay](onehop/README.md#reproduce-the-comparison)
+
 ## Try it
 
-Download this repository with **Code → Download ZIP** and extract it. Open `Lab-KO.html` locally to change a stored value and see which model notices. Four seed-101 models run in the browser with embedded weights. The reliability slider shows an analytic expectation. The lesson is in Korean and works offline.
+Download this repository with **Code → Download ZIP** and extract it. Open `Lab-KO.html` locally to change a stored value and see which model notices. Four seed-101 models run in the browser with embedded weights. The reliability slider shows an analytic expectation. For the one-hop exercise open `onehop/demo.html` and choose two sites to see which face turns. Both lessons are in Korean and work offline.
 
 For a numerical check, run these commands in a terminal with Git and Python 3.12. If you already extracted the ZIP, run only the last command in the folder that contains `check.py`. Use `python3` on systems that require that command.
 
@@ -18,9 +26,9 @@ cd mesh27
 python check.py
 ```
 
-This checks file hashes when present, reconstructs four layout scores, tests the explicit algorithm on generated inputs, checks the stored envelope and recomputes paired results from per-seed counts. It does not retrain models or enumerate all assignments. Run without Python optimization flags. See [the Korean exercise](QUICKSTART-KO.md) for a short lesson.
+This checks file hashes when present, reconstructs four layout scores, tests the explicit algorithm on generated inputs, checks the stored envelope and recomputes paired results from per-seed counts. For the one-hop experiment it also solves the routing problem again, checks the six-parameter certificates and recounts saved decisions. Training and full model replay are separate commands. Run without Python optimization flags. See [the Korean exercise](QUICKSTART-KO.md) for a short lesson.
 
-## Task and results
+## Two-hop task and results
 
 Each of 14 banks has a distinct random key, an original symbol, a proposed symbol and a commit bit. Each of 13 readers requests a key and must predict its committed symbol. Symbols are uniform from 0 to 7. A round of communication moves information one face-adjacent edge. The 27 sites update synchronously and the main model shares weights across sites and rounds. The grid is a software simulation. Episodes reset, and seeds generate every sample without an external corpus.
 
@@ -53,7 +61,7 @@ python src/verify.py --quick --workers 2
 sh reproduce.sh verify
 ```
 
-The quick PyTorch command tests geometry and four checkpoints. Full verification replays 178 original fits, 40 pooling fits and 20 deterministic controls. It also refreshes three summary CSVs in `followup/`. The check programs use `weights_only=True`. Inspect code before running downloaded software.
+The commands in this section apply to the two-hop benchmark. The quick PyTorch command tests geometry and four checkpoints. Full verification replays 178 original fits, 40 pooling fits and 20 deterministic controls. It also refreshes three summary CSVs in `followup/`. The check programs use `weights_only=True`. Inspect code before running downloaded software.
 
 ```sh
 sh reproduce.sh retrain
@@ -73,14 +81,14 @@ The first command retrains four primary seed-101 fits in temporary storage. The 
 
 ## Research status
 
-Version 1.1.0 adds the explicit key-indexed control, both learned pooling controls, a standard-library checker and the teaching exercise. The original 178 fits are retained. OpenAI Codex assisted extensively with design, code, execution, analysis and writing after a human proposed the spatial compute and memory arrangement. This is independent research software and has not been peer reviewed.
+Version 1.2.0 adds the separate one-hop experiment, 12 reference checkpoints, 12 shared fits, a CPU benchmark and a Korean routing exercise. All original two-hop results remain unchanged. Version 1.1.0 added the explicit key-indexed control, both learned pooling controls, a standard-library checker and the teaching exercise. The original 178 fits are retained. OpenAI Codex assisted extensively with design, code, execution, analysis and writing after a human proposed the spatial compute and memory arrangement. This is independent research software and has not been peer reviewed.
 
 To report a reproduction issue, include the command, CPU, library versions, seed, expected result and observed result. Please omit private file paths and credentials.
 
 ## Citation and reuse
 
-Geonwoo Byun (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.1.0) [Research software]. [Citation metadata](CITATION.cff).
+Geonwoo Byun (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.2.0) [Research software]. [Citation metadata](CITATION.cff).
 
 - The code is licensed under [Apache 2.0](LICENSE).
 - The documentation, figures, experimental results and trained weights are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). When sharing, credit the creator, link the license and indicate any changes.
-- In `Lab-KO.html`, the program is under Apache 2.0. The lesson and embedded model weights are under CC BY 4.0. See [NOTICE](NOTICE) for the scope of each license.
+- In `Lab-KO.html` and `onehop/demo.html`, the program is under Apache 2.0. The lesson and embedded model weights are under CC BY 4.0. See [NOTICE](NOTICE) for the scope of each license.

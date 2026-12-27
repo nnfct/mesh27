@@ -1,5 +1,7 @@
 # Mesh27
 
+[![Mesh27 v1.2.0 software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678253.svg)](https://doi.org/10.5281/zenodo.25678253)
+
 **Does reaching more memory banks help a Transformer read them?** On a 3 × 3 × 3 grid, one change in placement moved two-round accuracy in opposite directions. The answer depended on what the relay forwarded.
 
 ![Two layouts of 13 readers and 14 memory banks. Switching to P from C reduces recurrent attention accuracy by 8.25 percentage points and increases full packet accuracy by 18.89 points.](mesh27.svg)
@@ -87,7 +89,9 @@ To report a reproduction issue, include the command, CPU, library versions, seed
 
 ## Citation and reuse
 
-Geonwoo Byun (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.2.0) [Research software]. [Citation metadata](CITATION.cff).
+Byun, Geonwoo (2026). *Mesh27: A Reproducible Benchmark for Two-Hop Retrieval in Transformer Meshes* (v1.2.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25678253](https://doi.org/10.5281/zenodo.25678253)
+
+This DOI identifies the software and its archived experiments. For the exact files behind these results, use the [v1.2.0 release](https://github.com/nnfct/mesh27/releases/tag/v1.2.0) or the [Zenodo archive](https://zenodo.org/records/25678253). [Citation metadata](CITATION.cff) lists the author, release date and source commit.
 
 - The code is licensed under [Apache 2.0](LICENSE).
 - The documentation, figures, experimental results and trained weights are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). When sharing, credit the creator, link the license and indicate any changes.

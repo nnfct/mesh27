@@ -6,6 +6,10 @@ authors:
   - family-names: Byun
     given-names: Geonwoo
 version: "1.2.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25678253"
+url: "https://zenodo.org/records/25678253"
+commit: "0d3cd05f8638dd8e7a234c9613691f76677824aa"
 repository-code: "https://github.com/nnfct/mesh27"
 license-url: "https://github.com/nnfct/mesh27/blob/main/NOTICE"
 abstract: >-

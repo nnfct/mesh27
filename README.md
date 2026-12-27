@@ -2,6 +2,8 @@
 
 [![Mesh27 v1.2.0 software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678253.svg)](https://doi.org/10.5281/zenodo.25678253)
 
+[![CPU replay on main](https://github.com/nnfct/mesh27/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/nnfct/mesh27/actions/workflows/replay.yml)
+
 **Does reaching more memory banks help a Transformer read them?** On a 3 × 3 × 3 grid, one change in placement moved two-round accuracy in opposite directions. The answer depended on what the relay forwarded.
 
 ![Two layouts of 13 readers and 14 memory banks. Switching to P from C reduces recurrent attention accuracy by 8.25 percentage points and increases full packet accuracy by 18.89 points.](mesh27.svg)
@@ -29,6 +31,25 @@ python check.py
 ```
 
 This checks file hashes when present, reconstructs four layout scores, tests the explicit algorithm on generated inputs, checks the stored envelope and recomputes paired results from per-seed counts. For the one-hop experiment it also solves the routing problem again, checks the six-parameter certificates and recounts saved decisions. Training and full model replay are separate commands. Run without Python optimization flags. See [the Korean exercise](QUICKSTART-KO.md) for a short lesson.
+
+### Automated CPU replay
+
+The [workflow](.github/workflows/replay.yml) runs on pushes to `main` and on manual requests for that branch. The badge reports the project's own checks on a GitHub-hosted Ubuntu x64 runner. Independent replication by another group remains unverified.
+
+To run the same checks locally, use Python 3.12 in a fresh virtual environment with a C++17 compiler named `c++`. On Linux x64, run these commands from the repository root.
+
+```sh
+set -e
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+test -s SHA256SUMS
+python -B check.py
+python -m pip install torch==2.8.0+cpu --index-url https://download.pytorch.org/whl/cpu
+python -m pip install numpy==2.3.5
+python -B src/verify.py --quick --workers 2
+python -B .github/replay.py
+```
+
+The quick check scores 212,992 predictions from four two-hop checkpoints. The [one-hop check](.github/replay.py) evaluates the 12 published reference models with the published shared readers, then trains 12 shared readers in a temporary copy and repeats the evaluation. Both runs must reproduce the inputs, reference decisions, visibility and exact hit counts for each of 72 layouts and three routing modes. The logs separately report byte equality for training and evaluation JSON. Runtime labels, floating-point weights and decisions on hidden targets can differ across platforms even when scores match. The full two-hop replay and retraining remain manual.
 
 ## Two-hop task and results
 
